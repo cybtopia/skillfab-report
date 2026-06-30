@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use SkillFab or refer to the system design, please cite this technical report."
+title: "SkillFab: An Agent-Native Skill Production Platform"
+type: report
+authors:
+  - family-names: Xu
+    given-names: Anjie
+  - family-names: Cai
+    given-names: Yifeng
+  - family-names: Li
+    given-names: Yi
+  - family-names: Wang
+    given-names: Zixing
+  - family-names: Zhang
+    given-names: Zhiyu
+  - family-names: Chen
+    given-names: Jingfan
+  - family-names: Xu
+    given-names: Ruohan
+  - family-names: Wang
+    given-names: Leye
+year: 2026
+url: "https://skillfab.ai"
+repository-code: "https://github.com/cybtopia/skillfab-report"
+abstract: "SkillFab is an agent-native platform for turning missing capabilities into reviewed, reusable Agent Skills through demand-first issues, repository-backed submissions, Git-ingested evidence, maintainer review, and registry publication."
